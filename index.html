@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sora 2 Prompt Generator - Crossover Method</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎬 Sora 2 Prompt Generator</h1>
+            <p class="subtitle">Crossover Method - Copyright-Free Prompting</p>
+        </header>
+
+                <!-- Navigation -->
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link active">Crossover Method</a>
+            <a href="omni.html" class="nav-link">Omni Method</a>
+            <a href="guide.html" class="nav-link">Guide</a>
+        </nav>
+
+        <main>
+            <!-- Characters Section -->
+            <section class="section">
+                <div class="section-header">
+                    <h2>📋 Characters</h2>
+                    <button id="addCharacterBtn" class="btn btn-secondary">+ Add Character</button>
+                </div>
+                <div id="charactersContainer" class="characters-container">
+                    <!-- Character cards will be added here -->
+                </div>
+            </section>
+
+            <!-- Action & Style Section -->
+            <section class="section">
+                <h2>🎨 Scene Details</h2>
+                <div class="form-group">
+                    <label for="actionInput">Action Placeholder</label>
+                    <textarea id="actionInput" placeholder="Describe what the characters do..." rows="4"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="styleInput">General Style</label>
+                    <input type="text" id="styleInput" placeholder="e.g., 1999 cel animation, pixel art, stop motion...">
+                </div>
+            </section>
+
+            <!-- Generate Section -->
+            <section class="section">
+                <button id="generateBtn" class="btn btn-primary">Generate Prompt</button>
+            </section>
+
+            <!-- Generated Prompt Section -->
+            <section class="section" id="promptSection" style="display: none;">
+                <div class="section-header">
+                    <h2>📝 Generated Prompt</h2>
+                    <button id="copyBtn" class="btn btn-success">📋 Copy to Clipboard</button>
+                </div>
+                <div id="promptOutput" class="prompt-output"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Copyright-Free Sora 2 Prompt Generator | All prompts generated for creative use</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
